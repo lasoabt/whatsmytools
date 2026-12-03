@@ -166,4 +166,8 @@
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
+    <!-- blog:start -->
+    <url><loc>https://whatsmytools.org/blog/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+    <url><loc>https://whatsmytools.org/blog/what-device-am-i-using/</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority></url>
+    <!-- blog:end -->
 </urlset>

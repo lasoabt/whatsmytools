@@ -131,3 +131,42 @@ whatsmytools.org (20 tools), jpg2png.net (one converter page) and unit-converter
 
 ## Not in this plan
 - AI generation of any kind (costs per use), and a UK tips manager (a separate idea, kept for later)
+
+---
+
+# Plan: a simple blog on each site (3 Dec 2026)
+
+## How it works (same on all three sites)
+- You write an article as an HTML file (it starts with its <h1>) in `blog/posts/` (whatsmytools: `blog-posts/`), e.g. `blog/posts/open-heic-on-windows.html`:
+  ```
+  title: How to open HEIC photos on Windows
+  description: One line that shows in Google
+  date: 2026-12-05
+  tool: /heic-to-jpg/
+  ---
+  Normal text. **bold**, [links](/heic-to-jpg/), ## headings, - lists.
+  ```
+- Run `node scripts/build-blog.mjs` in that folder, then `git push` → live.
+- It makes each article page (`/blog/<name>/`), the blog home (`/blog/`, newest first) and adds them to the sitemap.
+- Each article: the site's own look, title, date, a "Try the tool" button when `tool:` is set, links to other articles, and the usual cookie/Analytics setup. Article structured data (BlogPosting) and canonical URL for Google.
+- A "Blog" link in each site's footer (and the whatsmytools top menu).
+- No new libraries: a small built-in reader for the basic formatting above.
+
+## Todo
+- [x] One shared builder script, copied into each site with its own settings (name, colours/CSS, header, footer, folder)
+- [x] Blog styles that match each site (retro green for whatsmytools, blue for jpg2png, green for unit-converters)
+- [x] The existing page builders (jpg2png, unit-converters) keep the blog's sitemap entries when they rebuild
+- [x] One short example article per site so the blog isn't empty (you can edit or delete it)
+- [x] "Blog" links in footers / menu
+- [x] Test in a browser: phone + desktop, no errors, links work; commit (you push)
+- [x] Review section here
+
+## Review (3 Dec 2026)
+- `scripts/build-blog.mjs` in each site (same script, settings at the top). The page around an article is copied from one of the site's own pages (jpg2png: png-to-jpg, unit-converters: kg-to-lbs, whatsmytools: privacy policy), so header, footer, cookie banner and Analytics always match.
+- Articles are HTML files with a small settings comment at the top: `date:` and `tool: /page/ | Button text`. The first paragraph becomes the Google description; the first picture the card picture on /blog/.
+- First articles: whatsmytools "What device am I using?", jpg2png "HEIC vs JPG", unit-converters "How to convert kg to lbs". Fixes: HEIC limit 10MB → 25MB; kg article's "weight converter" now goes to /kg-to-lbs/ and the kg-to-stone answer to /kg-to-stone/; links made site-relative. Pictures copied into each site's blog/img/ and shrunk (no hotlinking to marblism).
+- Sitemap: blog entries sit between `<!-- blog:start/end -->` markers; the page builders keep them.
+- `.assetsignore` (jpg2png, unit-converters) keeps blog/posts, scripts, projectplan.md and server.log off the live site.
+- "Blog" link: footers on all three; whatsmytools top menu and its legal pages (which had no footer links).
+- Tested in a browser on phone and desktop: all links resolve, no errors, no sideways scroll.
+- Adding an article: put the file in the posts folder, run `node scripts/build-blog.mjs`, push.

@@ -1,0 +1,69 @@
+<!--
+date: 2026-12-03
+tool: /tools/device-info/ | Check my device now
+-->
+<h1>What Device Am I Using? How to Check Your Device, Browser and Screen Details in Seconds</h1>
+<p><img src="/blog/img/device-check.webp" alt="A person checking a laptop and phone at a bright, uncluttered desk"></p>
+<p>“What device am I using?” usually means four things: your device hardware, operating system, browser and screen. Your browser can report useful details about all four in seconds, without installing anything.</p>
+<p>If a helpdesk has asked what device you’re on, or a website isn’t behaving properly, start with the <a href="/tools/device-info/">WhatsMyTools Device Information tool</a>. It runs its device check in your browser, so the information it displays is processed on your device.</p>
+<h2>How do I check what device I’m using?</h2>
+<p>Open the <a href="/tools/device-info/">Device Information tool</a> on your phone, tablet or computer. It can show details such as your likely device type, operating system, browser, screen resolution, viewport size, pixel ratio and other information your browser makes available.</p>
+<p>You don’t need an account or an app. If you need just one detail, use the specific check for your <a href="/tools/browser-version/">browser version</a>, <a href="/tools/os-check/">operating system</a> or <a href="/tools/screen-resolution/">screen resolution</a>.</p>
+<p><img src="/blog/img/device-panel.webp" alt="A clean browser window with a simple device information panel"></p>
+<h2>What does “device” mean in a browser check?</h2>
+<p>People use “device” to mean different things. In a browser check, it helps to separate these four details:</p>
+<ul>
+<li><strong>Device or model:</strong> The physical hardware, such as a phone, tablet or laptop. A specific model may not be available to the browser.</li>
+<li><strong>Operating system (OS):</strong> The main software running the device, such as Android, iOS, Windows, macOS or Linux.</li>
+<li><strong>Browser:</strong> The app you’re using to visit a website, such as Chrome, Safari, Firefox or Edge.</li>
+<li><strong>Screen details:</strong> The display dimensions the browser reports, along with the size of the page area you can currently see.</li>
+</ul>
+<p>These details aren’t interchangeable. An iPhone is a device; iOS is its operating system; Safari is a browser; and the screen and browser window have their own dimensions.</p>
+<h2>What can a website tell about my device?</h2>
+<p>A website can usually read some information your browser provides. This may include a user agent string, screen and viewport dimensions, browser language, time zone, whether JavaScript is available and some device capabilities.</p>
+<p>The exact details vary by browser and settings. A browser may report a broad platform or device category but hide a precise model or operating system version. So a device checker makes a best-effort reading from available information; it doesn’t have a direct view of every part of your hardware.</p>
+<p>In general, an ordinary website cannot read your phone’s serial number, IMEI or MAC address through a standard browser page. It also can’t reliably identify a specific model just because it can tell that you’re on a phone.</p>
+<h2>What is a user agent string?</h2>
+<p>A <strong>user agent</strong> is a line of text that a browser sends with requests to websites to describe itself. If you’ve searched “what is my user agent” or need to check user agent details for technical support, the <a href="/tools/user-agent/">WhatsMyTools User Agent lookup</a> can show and interpret the string your browser reports.</p>
+<p>Here’s a realistic example, also shown in <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Browser_detection_using_the_user_agent">MDN’s guide to browser detection</a>:</p>
+<p><code>Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:138.0) Gecko/20100101 Firefox/138.0</code></p>
+<p>The useful parts are:</p>
+<ul>
+<li><code>Macintosh; Intel Mac OS X 10.15</code> suggests a Mac platform.</li>
+<li><code>rv:138.0</code> identifies a version associated with Firefox’s rendering engine.</li>
+<li><code>Gecko/20100101</code> identifies the engine family used by Firefox.</li>
+<li><code>Firefox/138.0</code> names the browser and its version.</li>
+</ul>
+<p>Some tokens are historical or shared by different browsers, so the string can look more confusing than it is. It’s useful for a quick check, but it isn’t a perfect, guaranteed identity card for your device or browser.</p>
+<p><img src="/blog/img/user-agent-diagram.webp" alt="A simple diagram showing the parts of a browser user agent string"></p>
+<h2>Why is my screen resolution different from my browser size?</h2>
+<p>A screen resolution checker can show the display size reported to your browser. The <strong>viewport</strong> is different: it’s the area available to display the web page inside the browser window.</p>
+<p>On a computer, the viewport is usually shorter than the screen area because browser tabs, toolbars and other interface elements take up space. On a phone, browser controls and the way the page is displayed can affect what you see too. Resizing the browser window also changes the viewport without changing the physical screen.</p>
+<p>There’s another wrinkle: browsers measure page layouts in CSS pixels, which are not always the same as the display’s physical pixels. On a high-density screen, several physical pixels may be used to draw one CSS pixel. Browser zoom and display scaling can also affect the reported values. That’s why two checks of the “same” screen may show different numbers.</p>
+<p>If someone needs to know how a page fits in your browser, share the <strong>viewport size</strong> as well as the screen resolution. The <a href="/tools/screen-resolution/">screen resolution checker</a> displays both.</p>
+<p><img src="/blog/img/viewport-diagram.webp" alt="A minimal diagram contrasting the full display area with the smaller browser viewport"></p>
+<h2>When is it useful to check your device information?</h2>
+<p>A quick device check can make a problem easier to understand and report. It’s useful when:</p>
+<ul>
+<li><strong>A form or video won’t work:</strong> Tell support which browser and operating system you’re using, and whether you’re on a phone or computer.</li>
+<li><strong>You’re reporting a website bug:</strong> Share the browser version, OS, screen resolution and viewport. That gives the person investigating a clearer picture of what you saw.</li>
+<li><strong>You’re checking a second-hand device:</strong> Confirm that the browser and operating system match what the seller told you. A browser check is one useful clue, not proof of the device’s history or condition.</li>
+<li><strong>You’re checking app support:</strong> Compare the detected OS and browser with the app’s published requirements. A browser check can’t confirm every hardware feature or whether an app will run well.</li>
+<li><strong>A page looks wrong on your phone:</strong> Check whether the viewport is unexpectedly narrow, then try rotating your screen or resetting browser zoom.</li>
+</ul>
+<p>For troubleshooting, copy the details rather than relying on a vague description like “my phone” or “my computer”. If you need a specific check, use the <a href="/tools/os-check/">OS checker</a> or <a href="/tools/browser-version/">browser version checker</a>.</p>
+<h2>Is it safe to use an online device checker?</h2>
+<p>It’s sensible to ask what a checker does with the information it reads. Device and browser details can be more revealing when combined: for example, a website may also receive your IP address as part of the connection. A collection of browser and device signals can contribute to <strong>browser fingerprinting</strong>, a way of distinguishing browsers by their characteristics. <a href="https://www.w3.org/TR/fingerprinting-guidance/">The W3C explains the privacy risks</a>.</p>
+<p>A useful default is to choose a checker that processes the information it displays in your browser rather than sending it to a server for analysis. The WhatsMyTools device check processes device details locally and doesn’t require an installation or registration. That’s about the device check itself; visiting any website still involves a connection, and site-level services may operate separately. You can read the <a href="/privacy-policy.html">WhatsMyTools privacy policy</a> for more detail.</p>
+<h2>Frequently asked questions</h2>
+<h3>How do I find out what device I’m using?</h3>
+<p>Open the <a href="/tools/device-info/">Device Information tool</a> in your browser. It shows the device, browser, OS and screen information that your browser makes available.</p>
+<h3>Can a website see my device model?</h3>
+<p>Sometimes a browser may share a model or platform detail, but many report only a general device type or operating system. A website can’t assume that a broad “mobile” reading identifies your exact phone.</p>
+<h3>What is a user agent string?</h3>
+<p>It’s text sent by your browser that can include clues about the browser, its version and the operating system. Use a <a href="/tools/user-agent/">user agent lookup</a> to view and interpret the string.</p>
+<h3>Why does my screen resolution look different in the browser?</h3>
+<p>The browser may show dimensions in CSS pixels rather than physical screen pixels. The viewport also measures the page area, not the entire display, so it can be smaller than your screen resolution.</p>
+<h3>Is it safe to use an online device checker?</h3>
+<p>Prefer one that processes device information locally and clearly explains its privacy practices. The WhatsMyTools device check runs in your browser; see the site’s <a href="/privacy-policy.html">privacy policy</a> for information about the website more broadly.</p>
+<p>To see what your browser reports right now, open the <a href="/tools/device-info/">WhatsMyTools Device Information tool</a>.</p>
