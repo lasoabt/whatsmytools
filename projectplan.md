@@ -98,3 +98,36 @@ All 15 target files have been successfully updated to fix white background contr
 ✅ All changes verified to maintain functionality
 ✅ Visual contrast significantly improved
 ✅ Consistent color scheme applied across all files
+
+---
+
+# Plan: grow the three utility sites (3 Dec 2026)
+
+whatsmytools.org (20 tools), jpg2png.net (one converter page) and unit-converters.org (one converter page) get a few thousand visits a month between them, all hosted on Cloudflare (no running cost). Goal: more search traffic, and money beyond ads, without anything that costs money per use.
+
+## What the research says (3 Dec)
+- Ads alone earn little on small traffic (examples: ~$88 a month on ~10K views; ~$730 on ~290K visits). Free tools work best as the way in to something paid: a premium tier, a subscription, or another product.
+- Programmatic pages: one page per search (each conversion, each format pair) is how utility sites grow; sites with free tools grew organic traffic much faster in one 300-site study.
+- Directories: niche directories earn from paid and featured listings ($29–$299; AI-tool directories charge $39–$229 per listing) plus sponsors. Example: OpenAlternative ~$80K a year (65% ads/sponsors, 35% featured listings). Most take about a year to earn properly.
+- Selling: utility and converter sites sell on Flippa at roughly 2–4× a year's revenue (one sold converter: ~4.6× profit), so growing revenue also grows what the sites are worth.
+
+## Step 0: know the traffic (first)
+- [ ] All three sites in Google Search Console (owner) — waiting for the user. Analytics: all three already have a consent-gated GA4 tag (whatsmytools G-RFLBBWWF5B, jpg2png G-9NWDB6NP54, unit-converters G-6TTL9LM135); the earlier "none" was wrong, it loads from the cookie script
+- [ ] From Search Console: which pages and searches bring visits, to choose where to grow
+
+## Step 1: more pages (the quickest win)
+- [x] unit-converters.org: one page per conversion people search for ("cm to inches", "kg to lbs", "°C to °F", "ml to cups"…), each with the converter, a table and a short explanation; a sitemap of them all — done: 77 pages, branch feat/conversion-pages (also fixed: 0 gave a blank answer)
+- [x] jpg2png.net: a page for each conversion people search for, all in the browser: HEIC to JPG (iPhone photos), PNG to JPG, WebP to JPG/PNG, JPG to PDF, compress image — done: 9 pages, branch feat/format-pages (also fixed a load error on the home page)
+- [x] whatsmytools.org: link the tools to each other and to the two sites (one family of sites) — done: every tool links the other 19 and both sister sites; jpg2png and unit-converters link back
+
+## Step 2: something to pay for (no cost per use)
+- [ ] jpg2png: a small paid tier (£3–5 a month): many files at once, bigger files, no ads
+- [ ] whatsmytools: "watch my domain / IP": an email when a site goes down, its DNS changes or its certificate is about to expire (Cloudflare scheduled jobs; free for 1 domain, paid for more)
+- [x] jpg2png: a "turn these photos into a video ad" link to Clipzy's Product videos (test if image users click) — done: a note under the results on the 9 format pages (UTM-tagged per page, so Clipzy analytics shows the clicks)
+
+## Step 3 (idea to test): a directory on whatsmytools
+- [ ] A "free online tools" or developer-tools directory on whatsmytools.org: makers submit their tool; free basic listing, paid featured listing (~$29–99), later sponsors. Uses the site's existing traffic and the topic it already ranks for
+- [ ] Check first: how crowded tool directories are (AI-tool directories are many), and pick a narrower niche if needed (e.g. privacy-friendly / browser-only tools, network & IT tools)
+
+## Not in this plan
+- AI generation of any kind (costs per use), and a UK tips manager (a separate idea, kept for later)
