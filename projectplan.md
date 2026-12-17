@@ -196,3 +196,36 @@ Every page had two H1s because the logo is an `<h1>`. Google expects one main he
 - No CSS change needed: `* { margin: 0 }` already removed the heading's default spacing. A first try added an inline margin and moved the logo down 27 px; caught by the screenshot comparison and removed.
 - Checked: all 28 pages have exactly one H1; screenshots of 5 pages at desktop and phone width are pixel-identical before and after.
 - Blog rebuilt so articles use the new header. Owner's uncommitted changes (favicon, styles.css, cookie-consent.js, wrangler.jsonc, favicon-generator.html) left out of the commit.
+
+## Plan: more search traffic (17 Dec 2026), approved 17 Dec (A done)
+Search Console: 1,285 clicks from Google in the last 3 months (about 14 a day, no clear growth). Site audit findings:
+1. **Tool pages are very thin**: 66–220 words each (OS check 72, units 66, IP 110). The big sites for "what is my IP",
+   "screen resolution", "password generator" have a clear answer plus a useful explainer and FAQ. Thin pages rarely rank.
+2. **Name doesn't match the domain**: titles, logo and footer say "WhatsMyTools.com" (on 28 pages) but the site is
+   whatsmytools.org. Confusing for people and for Google's understanding of the brand.
+3. **Headings are styled code** ("WHATS.MY.IP.ADDRESS", "OS.DETECTION.TOOL"), not the words people search for.
+4. **7 tool pages have no canonical tag** (diff, image-resizer, ping, port-scanner, screen-resolution, units) + privacy/terms.
+5. **Titles are long** (55–102 characters), so Google cuts them off; ending "| WhatsMyTools.com" wastes space.
+6. Very competitive searches. Realistic aim: longer, more specific searches ("what is my screen resolution on a laptop",
+   "how to find my IP on iPhone") through fuller tool pages and articles.
+
+### Needed from owner first
+- [ ] Search Console export: Performance → Full report → last 16 months → Export (CSV or Google Sheets), which includes
+      Queries and Pages. Plus a screenshot of Indexing → Pages (indexed / not indexed + reasons)
+
+### Then, one step at a time (each checked and pushed before the next)
+- [x] A. Quick fixes: "WhatsMyTools.org" everywhere, canonical on the 9 pages, shorter titles, plain-English headings
+      (keeping the retro look with CSS, not in the words)
+- [ ] B. The 5 tool pages with the most impressions (from the export): add a short "how it works", step-by-step for
+      Windows/Mac/phone, and an FAQ with FAQ schema; link to the matching article
+- [ ] C. Articles for the searches where we show up but rank 8–30 (from the export)
+- [ ] D. Recheck Search Console after 4–6 weeks; repeat B for the next 5 pages
+
+### Review: step A (17 Dec 2026)
+- whatsmytools.com is **not ours** (a different tools site), so every "WhatsMyTools.com"/"WHATSMYTOOLS.COM" is now ".org": titles, logo, footer, descriptions, schema, about/privacy text, and 2 JS files (160 mentions).
+- New titles on 20 tools + home, privacy, terms: 41–59 characters, written as the search (e.g. "What's My IP Address? Free IP Checker | WhatsMyTools"); og:title/twitter:title match.
+- Headings in plain English ("What's My IP Address?", "Password Generator"…). CSS already uppercases `.tool-title`, so it still looks retro; no CSS change.
+- Canonical tag added to ping, port-scanner, screen-resolution, units, image-resizer, diff, privacy, terms (the other pages already had one).
+- Blog rebuilt (template is the privacy page). Checked all 28 sitemap pages at desktop and phone size: one H1, canonical = own address, valid JSON-LD, no sideways scroll, no ".com" left, no errors.
+- Left alone: the dotted menu labels (WHATS.MY.IP…), part of the design. The owner's line-ending-only changes (styles.css, favicon, cookie-consent.js, wrangler.jsonc, favicon-generator.html) not committed.
+- Next: step B once the Search Console export is in Downloads.

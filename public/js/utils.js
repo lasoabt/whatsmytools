@@ -1,4 +1,4 @@
-// Utility functions for WhatsMyTools.com
+// Utility functions for WhatsMyTools.org
 
 // Copy text to clipboard
 function copyToClipboard(text, button = null) {

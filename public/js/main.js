@@ -1,4 +1,4 @@
-// Main JavaScript for WhatsMyTools.com
+// Main JavaScript for WhatsMyTools.org
 
 // Initialize the application
 ready(() => {
