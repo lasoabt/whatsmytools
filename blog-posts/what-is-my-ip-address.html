@@ -1,0 +1,83 @@
+<!--
+date: 2026-12-17
+description: What your IP address is, public vs private IPs, IPv4 vs IPv6, what websites can and can't tell from it, and how to check yours in seconds.
+tool: /tools/ip/ | Check my IP address
+-->
+<h1>What Is My IP Address, and What Can People See From It?</h1>
+<p>Your IP address is the number that lets websites and services send information back to your device over the internet. You can see yours in a second with the <a href="/tools/ip/">WhatsMyTools IP checker</a>. This guide explains what that number means, the difference between public and private addresses, and what someone can (and can't) learn from it.</p>
+
+<h2>What is an IP address?</h2>
+<p>IP stands for Internet Protocol, the set of rules devices use to send data to each other. Every device on a network needs an address so data reaches the right place, a bit like a postal address for your internet connection. When you open a web page, your request carries your IP address so the website knows where to send the page.</p>
+
+<h2>Public vs private IP addresses</h2>
+<p>Most homes and offices actually have two kinds of address.</p>
+<h3>Your public IP address</h3>
+<p>This is the address the rest of the internet sees. It's assigned by your internet service provider (ISP) to your router, and every device in your home usually shares it. When you check "what is my IP" on a website, this is the address you see.</p>
+<h3>Your private (local) IP address</h3>
+<p>Inside your home network, your router gives each device its own private address, often starting with <code>192.168.</code>, <code>10.</code> or <code>172.16.</code> to <code>172.31.</code>. These only work within your network, which is why lots of homes around the world can use the same private numbers without clashing.</p>
+<p>Your router keeps track of which device asked for what, so when a web page comes back to your public address, it's passed on to the right phone or laptop.</p>
+
+<h2>IPv4 and IPv6</h2>
+<ul>
+<li><b>IPv4</b> addresses look like <code>203.0.113.42</code>: four numbers from 0 to 255. There are only about 4.3 billion of them, which isn't enough for every device in the world.</li>
+<li><b>IPv6</b> addresses look like <code>2001:db8:85a3::8a2e:370:7334</code>. They're much longer, giving a practically unlimited supply.</li>
+</ul>
+<p>Many connections now use both. Which one a website sees depends on your provider and the site. Both do the same job.</p>
+
+<h2>Does my IP address change?</h2>
+<p>Usually, yes, from time to time. Most home broadband and mobile connections get a <b>dynamic</b> IP address, which can change when your router restarts or after a set period. Some businesses pay for a <b>static</b> IP that stays the same, which is useful for running servers or for security rules that only allow certain addresses.</p>
+<p>Your IP also changes when you move between networks. Your phone has one address on home Wi-Fi, a different one on mobile data and another on café Wi-Fi.</p>
+
+<h2>What can people see from my IP address?</h2>
+<p>An IP lookup can usually reveal:</p>
+<ul>
+<li><b>Your internet provider</b>, such as BT, Virgin Media or a mobile network.</li>
+<li><b>An approximate location</b>, usually a country and region, sometimes a nearby town. It's often wrong, especially on mobile data, which may place you in a city miles away.</li>
+<li><b>A time zone</b> based on that location.</li>
+</ul>
+<p>That's the kind of information the <a href="/tools/ip/">IP checker</a> shows when you run it.</p>
+<h3>What it doesn't reveal</h3>
+<ul>
+<li>Your name</li>
+<li>Your street address</li>
+<li>Your phone number or email</li>
+<li>What's on your device</li>
+</ul>
+<p>Your ISP does know which customer had a particular IP address at a particular time, but it doesn't give that out to the public. In the UK, it can only be required to share it through legal routes, such as a request from the police or a court order.</p>
+
+<h2>Is it dangerous if someone knows my IP?</h2>
+<p>For most people, not really. Every website you visit sees your IP address; that's how the internet works. The main risks are limited:</p>
+<ul>
+<li><b>Rough location tracking</b> by websites and advertisers.</li>
+<li><b>Online gaming attacks</b>, where someone floods a connection to knock a player offline. This is rare for ordinary users.</li>
+<li><b>Scanning</b> for weak devices. Keeping your router updated and changing its default admin password protects you.</li>
+</ul>
+<p>Be wary of anyone who claims they can "hack you" or find your home with just your IP address. It's a common scare tactic in scam messages.</p>
+
+<h2>How to hide or change your IP address</h2>
+<ul>
+<li><b>Restart your router.</b> On many home connections this gives you a new public IP, though it'll still show the same provider and area.</li>
+<li><b>Use a VPN.</b> A virtual private network sends your traffic through its own servers, so websites see the VPN's IP address instead of yours. Choose a reputable provider, as the VPN can see your traffic instead.</li>
+<li><b>Switch networks.</b> Moving from Wi-Fi to mobile data gives you a different address.</li>
+</ul>
+
+<h2>How to find your IP address</h2>
+<h3>Your public IP</h3>
+<p>Open the <a href="/tools/ip/">IP address checker</a>. It shows your public IP along with the provider and approximate location linked to it. WhatsMyTools doesn't store or log the result.</p>
+<h3>Your private IP</h3>
+<ul>
+<li><b>Windows:</b> Settings, Network &amp; internet, then your Wi-Fi or Ethernet connection and its properties. Or type <code>ipconfig</code> in Command Prompt.</li>
+<li><b>Mac:</b> System Settings, Network, then select your connection and choose Details.</li>
+<li><b>iPhone:</b> Settings, Wi-Fi, then tap the ⓘ next to your network.</li>
+<li><b>Android:</b> Settings, Network &amp; internet (or Connections), Wi-Fi, then tap your network. Menu names vary by phone.</li>
+</ul>
+
+<h2>Related tools</h2>
+<ul>
+<li><a href="/tools/dns-lookup/">DNS lookup</a>: see which IP addresses a website's domain points to.</li>
+<li><a href="/tools/whois/">WHOIS lookup</a>: see who a domain is registered with.</li>
+<li><a href="/tools/device-info/">Device info</a>: check your browser, operating system and screen. See also <a href="/blog/what-device-am-i-using/">What device am I using?</a></li>
+</ul>
+
+<h2>In short</h2>
+<p>Your public IP address is how the internet sends data back to your connection. It reveals your provider and a rough location, not who you are. Check yours any time with the <a href="/tools/ip/">IP checker</a>.</p>

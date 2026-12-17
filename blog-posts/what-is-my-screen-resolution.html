@@ -1,0 +1,70 @@
+<!--
+date: 2026-12-17
+description: How to check your screen resolution on Windows, Mac and phones, what the numbers mean, and how resolution, viewport, scaling and pixel ratio differ.
+tool: /tools/screen-resolution/ | Check my screen resolution
+-->
+<h1>What Is My Screen Resolution? (and Why It Matters)</h1>
+<p>Your screen resolution is the number of pixels your display shows, written as width × height, such as 1920 × 1080. The quickest way to see yours is the <a href="/tools/screen-resolution/">WhatsMyTools screen resolution checker</a>, which also shows your browser's viewport size and pixel ratio. This guide explains what those numbers mean and why two people with the "same" screen can see different values.</p>
+
+<h2>What does screen resolution mean?</h2>
+<p>A screen is made of tiny dots of light called pixels. Resolution is how many there are across and down. A 1920 × 1080 screen has 1,920 pixels across and 1,080 down, about 2 million in total. More pixels mean sharper text and images, as long as the screen is big enough to show them.</p>
+
+<h2>Common resolutions</h2>
+<table>
+<thead><tr><th>Name</th><th>Resolution</th><th>Typical use</th></tr></thead>
+<tbody>
+<tr><td>HD (720p)</td><td>1280 × 720</td><td>Small or budget laptops, older TVs</td></tr>
+<tr><td>Full HD (1080p)</td><td>1920 × 1080</td><td>The most common desktop and laptop resolution</td></tr>
+<tr><td>QHD / 2K (1440p)</td><td>2560 × 1440</td><td>Larger monitors, gaming</td></tr>
+<tr><td>4K UHD</td><td>3840 × 2160</td><td>Large monitors and TVs</td></tr>
+<tr><td>5K</td><td>5120 × 2880</td><td>High-end displays, such as some iMacs</td></tr>
+</tbody>
+</table>
+
+<h2>Resolution, screen size and sharpness</h2>
+<p>Resolution and screen size are different things. A 13-inch laptop and a 27-inch monitor can both be 1920 × 1080, but the laptop looks much sharper because the same pixels are packed into a smaller space. This is measured as <b>pixels per inch (PPI)</b>. Higher PPI means crisper text, which is why phone screens look so sharp despite being small.</p>
+
+<h2>Why the checker might show a different number</h2>
+<p>If you check your resolution online and get, say, 1536 × 864 on a 1920 × 1080 laptop, nothing is wrong. It's down to <b>scaling</b>.</p>
+<h3>Display scaling</h3>
+<p>On high-resolution screens, everything would look tiny at full size, so Windows and macOS enlarge it. At 125% scaling, a 1920 × 1080 screen behaves like a 1536 × 864 screen for layout, while still using all its physical pixels for sharpness. Websites see the scaled size.</p>
+<h3>Device pixel ratio</h3>
+<p>The <b>device pixel ratio</b> is the number of physical pixels per "CSS pixel" that websites use for layout. A ratio of 1.25 matches 125% scaling. Apple Retina displays usually have a ratio of 2, and many phones have 3. Multiply the reported size by the pixel ratio to get the physical resolution: 1536 × 1.25 = 1920.</p>
+<h3>Viewport size</h3>
+<p>The <b>viewport</b> is the area inside your browser window where the page is drawn. It's smaller than your screen because of the browser's tabs, address bar and any toolbars, and it changes when you resize the window or zoom. Web designers care most about the viewport, since that's the space a page actually has. The <a href="/tools/screen-resolution/">screen resolution checker</a> shows the viewport live as you resize the window.</p>
+
+<h2>How to check your resolution</h2>
+<h3>Windows 10 and 11</h3>
+<ol>
+<li>Right-click the desktop and choose <b>Display settings</b>.</li>
+<li>Look at <b>Display resolution</b>. The one marked "Recommended" is your screen's native resolution.</li>
+<li><b>Scale</b> on the same page shows your scaling percentage.</li>
+</ol>
+<h3>Mac</h3>
+<ol>
+<li>Open the Apple menu and choose <b>System Settings</b>, then <b>Displays</b>.</li>
+<li>Hover over the size options, or choose "Advanced" to see the resolution the Mac uses for layout. Apple's tech specs for your model list the physical resolution.</li>
+</ol>
+<h3>iPhone and Android</h3>
+<p>Phones don't usually show resolution in settings (some Android phones do, under Display). The simplest way is to open the <a href="/tools/screen-resolution/">checker</a> in your phone's browser and multiply the width and height by the pixel ratio it shows, or look up your model's specifications.</p>
+
+<h2>When does screen resolution matter?</h2>
+<ul>
+<li><b>Choosing a monitor:</b> for a 24-inch screen, 1080p is fine; at 27 inches, 1440p looks noticeably sharper; 4K suits 27 inches and above, or detailed photo and video work.</li>
+<li><b>Making wallpapers or images:</b> create them at your physical resolution so they look sharp.</li>
+<li><b>Web design and testing:</b> check how a site looks at common viewport widths, from phones (around 360–430 CSS pixels wide) to large desktops.</li>
+<li><b>Gaming:</b> higher resolutions need a more powerful graphics card to keep frame rates smooth.</li>
+<li><b>Tech support:</b> helpdesks often ask for your resolution when something looks wrong on screen.</li>
+</ul>
+
+<h2>Fixing a blurry or stretched screen</h2>
+<p>If text looks fuzzy or everything seems stretched, your display may not be set to its native resolution. In Display settings, choose the "Recommended" option, then adjust <b>Scale</b> if things look too small, rather than lowering the resolution.</p>
+
+<h2>Related tools</h2>
+<ul>
+<li><a href="/tools/device-info/">Device info</a>: your browser, operating system and device details in one place. See also <a href="/blog/what-device-am-i-using/">What device am I using?</a></li>
+<li><a href="/tools/user-agent/">User agent checker</a>: see exactly what your browser tells websites about itself.</li>
+</ul>
+
+<h2>In short</h2>
+<p>Resolution is the number of pixels on your screen; scaling and pixel ratio explain why websites often see a smaller number. For your resolution, viewport and pixel ratio in one go, use the <a href="/tools/screen-resolution/">screen resolution checker</a>.</p>

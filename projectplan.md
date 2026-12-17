@@ -170,3 +170,18 @@ whatsmytools.org (20 tools), jpg2png.net (one converter page) and unit-converter
 - "Blog" link: footers on all three; whatsmytools top menu and its legal pages (which had no footer links).
 - Tested in a browser on phone and desktop: all links resolve, no errors, no sideways scroll.
 - Adding an article: put the file in the posts folder, run `node scripts/build-blog.mjs`, push.
+
+## Plan: 3 more blog articles (17 Dec 2026), approved 17 Dec
+Same style as "What device am I using?": practical, about 900–1,100 words.
+1. [x] **What Is My IP Address, and What Can People See From It?** ("what is my ip"): public vs private IP, IPv4/IPv6, what an IP reveals (rough location, provider) and what it doesn't, VPNs. Tools: /tools/ip/, /tools/dns-lookup/
+2. [x] **How to Create a Strong Password You Can Actually Remember** ("strong password"): length beats complexity, passphrases, password managers, two-factor, current NCSC advice. Tool: /tools/password/
+3. [x] **What Is My Screen Resolution? (and Why It Matters)** ("what is my screen resolution"): resolution vs screen size vs viewport, scaling, how to check on Windows/Mac/phone. Tools: /tools/screen-resolution/, /tools/device-info/
+- [x] Build, check pages, commit only the blog files; owner reads, then pushes
+
+### Review: 3 more articles (17 Dec 2026)
+- New in `blog-posts/`: `what-is-my-ip-address.html`, `how-to-create-a-strong-password.html`, `what-is-my-screen-resolution.html` (about 850–1,000 words each), each with its own Google description.
+- Matched to the tools: the IP checker shows IP, provider, city/region, country and time zone; the password generator runs in the browser with length and character options; the screen checker shows resolution, viewport and pixel ratio. Password advice follows current NCSC (three random words) and NIST (no forced changes) guidance.
+- Built: 4 articles; blog home, sitemap and the first article's "More articles" list updated. Checked at phone size: canonical, schema, no broken links, no errors.
+- Found, not changed: every page on the site (tools, privacy page, blog) has two H1s because the logo is an H1. Making the logo a normal element would fix it site-wide.
+- No pictures yet. Your uncommitted changes (favicon, styles, cookie-consent.js, wrangler.jsonc…) were left alone and not committed.
+- Owner: read the articles, then push.
