@@ -1,0 +1,64 @@
+<!--
+date: 2026-12-17
+description: How to check if a port is open online, on Windows and on Mac or Linux, what open, closed and filtered mean, and how to fix port forwarding that won't work.
+tool: /tools/port-scanner/ | Scan ports now
+-->
+<h1>How to Check if a Port Is Open (Online, Windows and Mac)</h1>
+<p>A port is a numbered door on a computer that a service listens on: websites use 443, SSH uses 22, Minecraft servers use 25565. Checking whether a port is open tells you if that service can be reached. You can run a quick check with the <a href="/tools/port-scanner/">WhatsMyTools port scanner</a>, and this guide shows how to test properly from Windows, Mac and Linux too.</p>
+
+<h2>Open, closed and filtered</h2>
+<ul>
+<li><b>Open:</b> something is listening and accepted the connection.</li>
+<li><b>Closed:</b> the computer answered, but nothing is listening on that port.</li>
+<li><b>Filtered (or timed out):</b> no answer at all, usually because a firewall is silently dropping the connection.</li>
+</ul>
+<p>Where you test from matters. A port can be open inside your home network but blocked from the internet, so always test from the place your users will connect from.</p>
+
+<h2>Check a port online</h2>
+<ol>
+<li>Open the <a href="/tools/port-scanner/">port scanner</a>.</li>
+<li>Enter the domain or IP address. For your home connection, use your public IP from <a href="/tools/ip/">What's my IP</a>.</li>
+<li>Choose a preset or type your own ports, then click <b>EXECUTE.PORT.SCAN</b>.</li>
+</ol>
+<p>The scanner runs in your browser, which makes it quick and private, but browsers block some ports for security and can only try web-style connections. Treat it as a fast first check and use the commands below for a definite answer.</p>
+
+<h2>Check a port on Windows</h2>
+<p>Open PowerShell (right-click Start &gt; Terminal or Windows PowerShell) and run:</p>
+<p><code>Test-NetConnection example.com -Port 443</code></p>
+<p>If <b>TcpTestSucceeded</b> says True, the port is open from your computer. To see which ports your own PC is listening on, run <code>netstat -ano | findstr LISTENING</code>.</p>
+
+<h2>Check a port on Mac and Linux</h2>
+<p>Open Terminal and run:</p>
+<p><code>nc -vz example.com 443</code></p>
+<p>"succeeded" or "open" means the port is reachable. To see what your own computer is listening on, use <code>lsof -i -P | grep LISTEN</code> on a Mac or <code>ss -tulpn</code> on Linux. For a full scan of a machine you're responsible for, the free tool Nmap is the standard choice.</p>
+
+<h2>Port forwarding not working? Check these</h2>
+<ol>
+<li><b>Is the service running?</b> Check on the computer itself first, using the listening commands above.</li>
+<li><b>Is the computer's firewall allowing it?</b> Windows Defender Firewall and macOS often block new apps until you allow them.</li>
+<li><b>Does the router rule point to the right device?</b> Use the computer's current local IP (such as 192.168.1.20). Give it a fixed (reserved) address so it doesn't change.</li>
+<li><b>Are you testing from outside?</b> Many routers can't test their own public IP from inside the network. Turn off Wi-Fi on your phone and test over mobile data.</li>
+<li><b>Does your provider share your IP?</b> If the "WAN IP" on your router's status page doesn't match your public IP, your provider uses carrier-grade NAT and port forwarding won't work. Ask them for a public IP, or use a tunnel service instead.</li>
+<li><b>Is the port blocked by your provider?</b> Some block ports such as 25 (email) or 80 on home connections.</li>
+</ol>
+
+<h2>Which ports should be open?</h2>
+<p>On a home network, normally none. Only open the ports a specific service needs, and close them again when you're done. Exposed Remote Desktop (3389), databases (3306, 5432) and old file sharing (445) are common targets for attacks.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Is it legal to check if a port is open?</h3>
+<p>Checking your own devices, or systems you have permission to test, is fine. Scanning other people's networks without permission can break your provider's rules or the law, so don't.</p>
+<h3>Why does the port show as filtered?</h3>
+<p>A firewall somewhere (on the device, the router or your provider) is dropping the connection, or nothing is set up to accept it yet.</p>
+<h3>How do I check if a port is open on my router?</h3>
+<p>Test your public IP from outside your network, for example with the <a href="/tools/port-scanner/">port scanner</a> on your phone using mobile data.</p>
+
+<h2>Related tools</h2>
+<ul>
+<li><a href="/tools/ip/">What's my IP address</a>: find the public IP to test.</li>
+<li><a href="/tools/ping/">Ping test</a>: check whether a host responds at all. See also <a href="/blog/what-is-a-good-ping/">What is a good ping?</a></li>
+<li><a href="/tools/dns-lookup/">DNS lookup</a>: make sure a domain points to the right IP.</li>
+</ul>
+
+<h2>In short</h2>
+<p>Test from where your users will connect, check the service and firewall first, then the router rule. For a quick look, use the <a href="/tools/port-scanner/">port scanner</a>; for a definite answer, use Test-NetConnection or nc.</p>

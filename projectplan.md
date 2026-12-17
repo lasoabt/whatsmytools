@@ -218,7 +218,7 @@ Search Console: 1,285 clicks from Google in the last 3 months (about 14 a day, n
       (keeping the retro look with CSS, not in the words)
 - [~] B. The 5 tool pages with the most impressions (from the export): add a short "how it works", step-by-step for
       Windows/Mac/phone, and an FAQ with FAQ schema; link to the matching article
-- [ ] C. Articles for the searches where we show up but rank 8–30 (from the export)
+- [x] C. Articles for the searches where we show up but rank 8–30 (from the export)
 - [ ] D. Recheck Search Console after 4–6 weeks; repeat B for the next 5 pages
 
 ### Review: step A (17 Dec 2026)
@@ -244,3 +244,24 @@ Search Console: 1,285 clicks from Google in the last 3 months (about 14 a day, n
 - New Google descriptions (151-153 characters) and FAQ structured data, same inline style as batch 1.
 - Checked desktop + phone: one H1, valid structured data, no sideways scroll, no errors.
 - Note: the browser checker's "up to date" test uses fixed minimum versions (Chrome/Edge 120, Firefox 115, Safari 17), which are now old. The guide tells people to use the About page for the exact answer; the code was left alone.
+
+## Plan: step C, 3 articles for searches we nearly rank for (17 Dec 2026), approved 17 Dec
+From the Search Console export: searches where we're already at position 8-30 but no page is really about them. (Tool-page searches like "my device info" and "port scanner" were covered in step B.)
+
+1. **"What Is a Good Ping? How to Test Your Ping and Latency"**: "whats my ping" (155 impressions, position 16), "what is my ping", "network ping test", "check my ping", "latency test", "ping tester". Good/bad ping numbers for gaming, video calls and browsing, how to test, what causes high ping and how to lower it. Button: Ping test.
+2. **"How to Check if a Port Is Open (Online, Windows and Mac)"**: "check open ports online", "port scan test", "probe my ports", "port scan website" and supports the port scanner page (14,910 impressions, position 26). Online check, Windows Test-NetConnection, Mac/Linux nc, port forwarding problems, staying legal. Button: Port scanner.
+3. **"How to Find Your Device ID and Phone Model (Android, iPhone, Windows)"**: "check device id online" (158, position 15), "my device id online" (125), "my mobile device information", "my phone info online", "my device info on my phone". Honest that websites can't read device IDs, IMEI or model, then step-by-step for each system. Button: Device info.
+
+- [x] Write the 3 articles in blog-posts/ (same format as before: date, description, tool button), linking to the matching tools and existing articles
+- [x] Add a short link from each matching tool page's "Related tools" list to its new article
+- [x] Build the blog, check desktop + phone (one H1, no broken links, no sideways scroll, no errors)
+- [x] Commit only these files
+- [ ] Owner proofreads and pushes; I check it's live
+- [x] Review section here
+
+### Review: step C (17 Dec 2026)
+- 3 new articles: "What Is a Good Ping?" (ping table, how to test online/Windows/Mac, causes and fixes), "How to Check if a Port Is Open" (online, Test-NetConnection, nc, port-forwarding checklist incl. carrier-grade NAT), "How to Find Your Device ID and Phone Model" (*#06#, iPhone/Android/Windows/Mac steps, honest that websites can't read IDs).
+- Links back from the tools: device info and port scanner "Related tools" lists, and one line on the ping page.
+- Blog rebuilt (7 articles); sitemap and "more articles" lists updated automatically.
+- Checked desktop + phone: one H1, own canonical, valid structured data, no broken internal links, no sideways scroll, no errors.
+- Next: step D, recheck Search Console mid-January 2027.

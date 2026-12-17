@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Check if a Port Is Open (Online, Windows and Mac) | WhatsMyTools</title>
+    <link rel="stylesheet" href="/css/styles.css?v=2">
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+    <meta name="description" content="How to check if a port is open online, on Windows and on Mac or Linux, what open, closed and filtered mean, and how to fix port forwarding that won't work.">
+    <link rel="canonical" href="https://whatsmytools.org/blog/how-to-check-if-a-port-is-open/">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://whatsmytools.org/blog/how-to-check-if-a-port-is-open/">
+    <meta property="og:title" content="How to Check if a Port Is Open (Online, Windows and Mac)">
+    <meta property="og:description" content="How to check if a port is open online, on Windows and on Mac or Linux, what open, closed and filtered mean, and how to fix port forwarding that won't work.">
+    <meta property="og:site_name" content="WhatsMyTools">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"How to Check if a Port Is Open (Online, Windows and Mac)","description":"How to check if a port is open online, on Windows and on Mac or Linux, what open, closed and filtered mean, and how to fix port forwarding that won't work.","datePublished":"2026-12-17","dateModified":"2026-12-17","url":"https://whatsmytools.org/blog/how-to-check-if-a-port-is-open/","mainEntityOfPage":"https://whatsmytools.org/blog/how-to-check-if-a-port-is-open/","author":{"@type":"Organization","name":"WhatsMyTools","url":"https://whatsmytools.org/"},"publisher":{"@type":"Organization","name":"WhatsMyTools","url":"https://whatsmytools.org/"}}</script>
+    <style>
+.blog-wrap{max-width:760px;margin:0 auto;padding:1rem 16px 2rem;line-height:1.7;box-sizing:border-box}
+.blog-wrap h1{font-size:2rem;line-height:1.25;margin:.5rem 0 1rem;text-wrap:balance}
+.blog-wrap h2{font-size:1.4rem;margin:2rem 0 .75rem;line-height:1.3}
+.blog-wrap h3{font-size:1.1rem;margin:1.5rem 0 .5rem}
+.blog-wrap p,.blog-wrap ul,.blog-wrap ol{margin:0 0 1rem}
+.blog-wrap ul,.blog-wrap ol{padding-left:1.4rem}
+.blog-wrap li{margin-bottom:.35rem}
+.blog-wrap img{max-width:100%;height:auto;border-radius:8px;display:block;margin:1rem auto}
+.blog-wrap a{color:#00aa00}
+.blog-wrap code{font-size:.9em;padding:.1em .35em;border-radius:4px;background:rgba(127,127,127,.15);word-break:break-word}
+.blog-wrap .table-wrap{overflow-x:auto;margin:0 0 1.25rem}
+.blog-wrap table{border-collapse:collapse;width:100%;min-width:420px}
+.blog-wrap th,.blog-wrap td{border:1px solid rgba(127,127,127,.35);padding:.5rem .75rem;text-align:left;vertical-align:top}
+.blog-wrap th[align=right],.blog-wrap td[align=right]{text-align:right}
+.blog-crumb,.blog-date{font-size:.9rem;opacity:.75}
+.blog-crumb a{color:inherit}
+.blog-cta{margin:2rem 0;padding:1.25rem;border:2px solid #00aa00;border-radius:10px;text-align:center}
+.blog-cta a{display:inline-block;margin-top:.5rem;padding:.6rem 1.2rem;border-radius:6px;background:#00aa00;color:#fff;text-decoration:none;font-weight:700}
+.blog-list{list-style:none;padding:0;margin:0;display:grid;gap:1.25rem}
+.blog-list li{padding:1rem;border:1px solid rgba(127,127,127,.3);border-radius:10px}
+.blog-list h2{margin:.25rem 0 .5rem;font-size:1.25rem}
+.blog-list p{margin:0}
+.blog-list img{margin:0 0 .75rem;aspect-ratio:16/9;object-fit:cover;width:100%}
+@media (max-width:600px){.blog-wrap h1{font-size:1.5rem}.blog-wrap h2{font-size:1.25rem}}
+</style>
+</head>
+<body>
+    <header class="retro-header">
+        <div class="container">
+            <div class="retro-logo">
+                <a href="/" style="color: #00ff00; text-decoration: none;">
+                    <span class="cursor-blink">></span> WHATSMYTOOLS.ORG <span class="cursor-blink">_</span>
+                </a>
+            </div>
+            <p class="retro-tagline">SYSTEM.TOOLS.ONLINE :: PRIVACY.FIRST :: CLIENT.SIDE.PROCESSING</p>
+        </div>
+    </header>
+
+    <nav class="retro-nav">
+        <div class="container">
+            <div style="text-align: center;">
+                <a href="/" class="btn btn-secondary">&larr; RETURN.TO.MAIN.MENU</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="retro-main">
+
+        <article class="blog-wrap">
+            <nav class="blog-crumb"><a href="/">WhatsMyTools</a> › <a href="/blog/">Blog</a></nav>
+            <p class="blog-date">17 December 2026</p>
+<h1>How to Check if a Port Is Open (Online, Windows and Mac)</h1>
+<p>A port is a numbered door on a computer that a service listens on: websites use 443, SSH uses 22, Minecraft servers use 25565. Checking whether a port is open tells you if that service can be reached. You can run a quick check with the <a href="/tools/port-scanner/">WhatsMyTools port scanner</a>, and this guide shows how to test properly from Windows, Mac and Linux too.</p>
+
+<h2>Open, closed and filtered</h2>
+<ul>
+<li><b>Open:</b> something is listening and accepted the connection.</li>
+<li><b>Closed:</b> the computer answered, but nothing is listening on that port.</li>
+<li><b>Filtered (or timed out):</b> no answer at all, usually because a firewall is silently dropping the connection.</li>
+</ul>
+<p>Where you test from matters. A port can be open inside your home network but blocked from the internet, so always test from the place your users will connect from.</p>
+
+<h2>Check a port online</h2>
+<ol>
+<li>Open the <a href="/tools/port-scanner/">port scanner</a>.</li>
+<li>Enter the domain or IP address. For your home connection, use your public IP from <a href="/tools/ip/">What's my IP</a>.</li>
+<li>Choose a preset or type your own ports, then click <b>EXECUTE.PORT.SCAN</b>.</li>
+</ol>
+<p>The scanner runs in your browser, which makes it quick and private, but browsers block some ports for security and can only try web-style connections. Treat it as a fast first check and use the commands below for a definite answer.</p>
+
+<h2>Check a port on Windows</h2>
+<p>Open PowerShell (right-click Start &gt; Terminal or Windows PowerShell) and run:</p>
+<p><code>Test-NetConnection example.com -Port 443</code></p>
+<p>If <b>TcpTestSucceeded</b> says True, the port is open from your computer. To see which ports your own PC is listening on, run <code>netstat -ano | findstr LISTENING</code>.</p>
+
+<h2>Check a port on Mac and Linux</h2>
+<p>Open Terminal and run:</p>
+<p><code>nc -vz example.com 443</code></p>
+<p>"succeeded" or "open" means the port is reachable. To see what your own computer is listening on, use <code>lsof -i -P | grep LISTEN</code> on a Mac or <code>ss -tulpn</code> on Linux. For a full scan of a machine you're responsible for, the free tool Nmap is the standard choice.</p>
+
+<h2>Port forwarding not working? Check these</h2>
+<ol>
+<li><b>Is the service running?</b> Check on the computer itself first, using the listening commands above.</li>
+<li><b>Is the computer's firewall allowing it?</b> Windows Defender Firewall and macOS often block new apps until you allow them.</li>
+<li><b>Does the router rule point to the right device?</b> Use the computer's current local IP (such as 192.168.1.20). Give it a fixed (reserved) address so it doesn't change.</li>
+<li><b>Are you testing from outside?</b> Many routers can't test their own public IP from inside the network. Turn off Wi-Fi on your phone and test over mobile data.</li>
+<li><b>Does your provider share your IP?</b> If the "WAN IP" on your router's status page doesn't match your public IP, your provider uses carrier-grade NAT and port forwarding won't work. Ask them for a public IP, or use a tunnel service instead.</li>
+<li><b>Is the port blocked by your provider?</b> Some block ports such as 25 (email) or 80 on home connections.</li>
+</ol>
+
+<h2>Which ports should be open?</h2>
+<p>On a home network, normally none. Only open the ports a specific service needs, and close them again when you're done. Exposed Remote Desktop (3389), databases (3306, 5432) and old file sharing (445) are common targets for attacks.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Is it legal to check if a port is open?</h3>
+<p>Checking your own devices, or systems you have permission to test, is fine. Scanning other people's networks without permission can break your provider's rules or the law, so don't.</p>
+<h3>Why does the port show as filtered?</h3>
+<p>A firewall somewhere (on the device, the router or your provider) is dropping the connection, or nothing is set up to accept it yet.</p>
+<h3>How do I check if a port is open on my router?</h3>
+<p>Test your public IP from outside your network, for example with the <a href="/tools/port-scanner/">port scanner</a> on your phone using mobile data.</p>
+
+<h2>Related tools</h2>
+<ul>
+<li><a href="/tools/ip/">What's my IP address</a>: find the public IP to test.</li>
+<li><a href="/tools/ping/">Ping test</a>: check whether a host responds at all. See also <a href="/blog/what-is-a-good-ping/">What is a good ping?</a></li>
+<li><a href="/tools/dns-lookup/">DNS lookup</a>: make sure a domain points to the right IP.</li>
+</ul>
+
+<h2>In short</h2>
+<p>Test from where your users will connect, check the service and firewall first, then the router rule. For a quick look, use the <a href="/tools/port-scanner/">port scanner</a>; for a definite answer, use Test-NetConnection or nc.</p>
+            <div class="blog-cta"><strong>Free, private and right in your browser</strong><br><a href="/tools/port-scanner/">Scan ports now</a></div>
+            <h2>More articles</h2>
+            <ul><li><a href="/blog/how-to-create-a-strong-password/">How to Create a Strong Password You Can Actually Remember</a></li><li><a href="/blog/how-to-find-your-device-id/">How to Find Your Device ID and Phone Model (Android, iPhone, Windows)</a></li><li><a href="/blog/what-is-a-good-ping/">What Is a Good Ping? How to Test Your Ping and Latency</a></li><li><a href="/blog/what-is-my-ip-address/">What Is My IP Address, and What Can People See From It?</a></li><li><a href="/blog/what-is-my-screen-resolution/">What Is My Screen Resolution? (and Why It Matters)</a></li></ul>
+            <p><a href="/blog/">← All articles</a></p>
+        </article>
+    </main>
+
+    <footer class="retro-footer">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 1rem;">
+                <a href="/blog/" class="nav-link" style="margin: 0 1rem;">BLOG</a>
+                <a href="/privacy-policy.html" class="nav-link" style="margin: 0 1rem;">PRIVACY.POLICY</a>
+                <a href="/terms-of-service.html" class="nav-link" style="margin: 0 1rem;">TERMS.OF.SERVICE</a>
+            </div>
+            <p>SYSTEM COPYRIGHT (C) 2024 WHATSMYTOOLS.ORG :: ALL.RIGHTS.RESERVED :: RUN.LOCAL.EXECUTE.SAFE</p>
+        </div>
+    </footer>
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-consent-banner" class="cookie-consent hidden">
+        <div class="cookie-consent-content">
+            <div class="cookie-consent-text">
+                <h3><span class="cursor-blink">></span> COOKIE.CONSENT</h3>
+                <p>This site uses cookies from Google Analytics and Google AdSense to improve your experience and support free services. <a href="/privacy-policy.html">Learn more</a></p>
+            </div>
+            <div class="cookie-consent-buttons">
+                <button id="cookie-accept" class="cookie-consent-btn cookie-consent-btn-accept">ACCEPT</button>
+                <button id="cookie-decline" class="cookie-consent-btn">DECLINE</button>
+            </div>
+        </div>
+    </div>
+    <script src="/js/cookie-consent.js"></script>
+</body>
+</html>

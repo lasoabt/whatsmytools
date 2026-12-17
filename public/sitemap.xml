@@ -168,7 +168,10 @@
   </url>
     <!-- blog:start -->
     <url><loc>https://whatsmytools.org/blog/</loc><lastmod>2026-12-17</lastmod><priority>0.6</priority></url>
+    <url><loc>https://whatsmytools.org/blog/how-to-check-if-a-port-is-open/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
     <url><loc>https://whatsmytools.org/blog/how-to-create-a-strong-password/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+    <url><loc>https://whatsmytools.org/blog/how-to-find-your-device-id/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+    <url><loc>https://whatsmytools.org/blog/what-is-a-good-ping/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
     <url><loc>https://whatsmytools.org/blog/what-is-my-ip-address/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
     <url><loc>https://whatsmytools.org/blog/what-is-my-screen-resolution/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
     <url><loc>https://whatsmytools.org/blog/what-device-am-i-using/</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority></url>
