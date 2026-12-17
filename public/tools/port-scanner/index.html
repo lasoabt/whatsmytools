@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Online port scanner to check open ports on any host. Test common ports like 80, 443, 22, 21 for network security analysis.">
+    <meta name="description" content="Free online port scanner: check if common ports like 80, 443 and 22 respond on a host, what open, closed and filtered mean, and how to test ports properly.">
     <meta name="keywords" content="online port scanner, check open ports, port check tool, open port test, network security scanner online">
     <title>Port Scanner: Check Open Ports Online | WhatsMyTools</title>
     <link rel="canonical" href="https://whatsmytools.org/tools/port-scanner/">
     <link rel="stylesheet" href="../../css/styles.css?v=10">
     <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
     <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is port scanning legal?", "acceptedAnswer": {"@type": "Answer", "text": "Scanning your own devices, or systems you have permission to test, is fine. Scanning other people's systems without permission may break a provider's terms of service or the law, depending on where you are and what you do."}}, {"@type": "Question", "name": "Why do my results differ from Nmap?", "acceptedAnswer": {"@type": "Answer", "text": "Browsers can't open raw network connections and block many ports for security. Nmap talks to the network directly, so it sees more detail. Use this tool for a quick check and Nmap for a thorough one."}}, {"@type": "Question", "name": "Why is a port I opened showing as filtered?", "acceptedAnswer": {"@type": "Answer", "text": "Usually a firewall (on the device, the router or your internet provider) is blocking it, port forwarding isn't set up, or nothing is listening on that port yet. Also try testing from outside your network."}}, {"@type": "Question", "name": "Which ports should be open on a home network?", "acceptedAnswer": {"@type": "Answer", "text": "Normally none need to be open to the internet. Only open a port when a specific service needs it, such as a game server or a remote access tool, and close it again when you're done."}}]}</script>
 </head>
 <body>
     <header class="retro-header">
@@ -143,6 +144,72 @@
                         <strong>Legal Notice:</strong> Only scan hosts that you own or have explicit permission to test. 
                         Unauthorized port scanning may violate terms of service or local laws.
                     </div>
+                </div>
+                <div class="mt-2 seo-guide">
+<style>.seo-guide a{color:#00ff00}.seo-guide ul,.seo-guide ol{padding-left:1.6rem;margin:0 0 1rem}.seo-guide li{margin-bottom:.35rem}.seo-guide h2{margin:1.5rem 0 .5rem}</style>
+                    <h2>How this online port scanner works</h2>
+                    <ol>
+                        <li>Enter a host name (like <code>example.com</code>) or an IP address.</li>
+                        <li>Pick a preset: common ports, web services, mail services, or your own list of ports.</li>
+                        <li>Click <strong>EXECUTE.PORT.SCAN</strong>. Each port is tested from your browser and shown as open, closed, filtered or timed out.</li>
+                    </ol>
+                    <p>Because the test runs in your browser, it checks whether ports are reachable <strong>from your own connection</strong>. Browsers also block certain ports and connection types for security, so treat the results as a quick check rather than a full security audit.</p>
+
+                    <h2>What open, closed and filtered mean</h2>
+                    <ul>
+                        <li><strong>Open:</strong> a service is listening and accepted the connection, such as a web server on port 443.</li>
+                        <li><strong>Closed:</strong> the host answered but nothing is listening on that port.</li>
+                        <li><strong>Filtered or timeout:</strong> no answer came back, usually because a firewall is silently dropping the connection. From a browser this can also mean the browser itself blocked the attempt.</li>
+                    </ul>
+
+                    <h2>Common ports and what they're used for</h2>
+                    <ul>
+                        <li><strong>20/21</strong>: FTP file transfer</li>
+                        <li><strong>22</strong>: SSH secure remote login</li>
+                        <li><strong>25, 465, 587</strong>: SMTP email sending</li>
+                        <li><strong>53</strong>: DNS</li>
+                        <li><strong>80</strong>: HTTP websites</li>
+                        <li><strong>110 / 995</strong>: POP3 email</li>
+                        <li><strong>143 / 993</strong>: IMAP email</li>
+                        <li><strong>443</strong>: HTTPS secure websites</li>
+                        <li><strong>3306</strong>: MySQL databases</li>
+                        <li><strong>3389</strong>: Windows Remote Desktop</li>
+                        <li><strong>8080</strong>: alternative web servers and proxies</li>
+                    </ul>
+                    <p>As a rule, only the ports you actually need should be open to the internet. An exposed database (3306) or Remote Desktop (3389) port is a common target for attacks.</p>
+
+                    <h2>How to check if a port is open on your own network</h2>
+                    <ol>
+                        <li>Find your public IP address with the <a href="/tools/ip/">IP address checker</a>.</li>
+                        <li>For an accurate result, test from <strong>outside</strong> your network, for example from your phone on mobile data with Wi-Fi turned off. Many home routers don't handle tests from inside the same network.</li>
+                        <li>If a port you expect to be open shows as filtered, check your router's <strong>port forwarding</strong> settings and the firewall on the device running the service.</li>
+                    </ol>
+
+                    <h2>Checking ports with your own computer</h2>
+                    <p>For a more complete test, use a dedicated tool on a network you manage:</p>
+                    <ul>
+                        <li><strong>Windows (PowerShell):</strong> <code>Test-NetConnection example.com -Port 443</code></li>
+                        <li><strong>Mac or Linux:</strong> <code>nc -zv example.com 443</code></li>
+                        <li><strong>Nmap</strong>, the standard free network scanner, for scanning many ports at once.</li>
+                    </ul>
+
+                    <h2>Frequently asked questions</h2>
+                    <h3>Is port scanning legal?</h3>
+                    <p>Scanning your own devices, or systems you have permission to test, is fine. Scanning other people's systems without permission may break a provider's terms of service or the law, depending on where you are and what you do.</p>
+                    <h3>Why do my results differ from Nmap?</h3>
+                    <p>Browsers can't open raw network connections and block many ports for security. Nmap talks to the network directly, so it sees more detail. Use this tool for a quick check and Nmap for a thorough one.</p>
+                    <h3>Why is a port I opened showing as filtered?</h3>
+                    <p>Usually a firewall (on the device, the router or your internet provider) is blocking it, port forwarding isn't set up, or nothing is listening on that port yet. Also try testing from outside your network.</p>
+                    <h3>Which ports should be open on a home network?</h3>
+                    <p>Normally none need to be open to the internet. Only open a port when a specific service needs it, such as a game server or a remote access tool, and close it again when you're done.</p>
+
+                    <h2>Related tools</h2>
+                    <ul>
+                        <li><a href="/tools/ip/">What's my IP address</a></li>
+                        <li><a href="/tools/ping/">Ping test</a>: check whether a host responds and how fast.</li>
+                        <li><a href="/tools/dns-lookup/">DNS lookup</a>: see which IP addresses a domain points to.</li>
+                        <li>Guide: <a href="/blog/what-is-my-ip-address/">What is my IP address, and what can people see from it?</a></li>
+                    </ul>
                 </div>
             </div>
         </div>

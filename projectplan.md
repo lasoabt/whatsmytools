@@ -197,7 +197,7 @@ Every page had two H1s because the logo is an `<h1>`. Google expects one main he
 - Checked: all 28 pages have exactly one H1; screenshots of 5 pages at desktop and phone width are pixel-identical before and after.
 - Blog rebuilt so articles use the new header. Owner's uncommitted changes (favicon, styles.css, cookie-consent.js, wrangler.jsonc, favicon-generator.html) left out of the commit.
 
-## Plan: more search traffic (17 Dec 2026), approved 17 Dec (A done)
+## Plan: more search traffic (17 Dec 2026), approved 17 Dec (A done, B first 3 pages done)
 Search Console: 1,285 clicks from Google in the last 3 months (about 14 a day, no clear growth). Site audit findings:
 1. **Tool pages are very thin**: 66–220 words each (OS check 72, units 66, IP 110). The big sites for "what is my IP",
    "screen resolution", "password generator" have a clear answer plus a useful explainer and FAQ. Thin pages rarely rank.
@@ -210,13 +210,13 @@ Search Console: 1,285 clicks from Google in the last 3 months (about 14 a day, n
    "how to find my IP on iPhone") through fuller tool pages and articles.
 
 ### Needed from owner first
-- [ ] Search Console export: Performance → Full report → last 16 months → Export (CSV or Google Sheets), which includes
+- [x] Search Console export: Performance → Full report → last 16 months → Export (CSV or Google Sheets), which includes
       Queries and Pages. Plus a screenshot of Indexing → Pages (indexed / not indexed + reasons)
 
 ### Then, one step at a time (each checked and pushed before the next)
 - [x] A. Quick fixes: "WhatsMyTools.org" everywhere, canonical on the 9 pages, shorter titles, plain-English headings
       (keeping the retro look with CSS, not in the words)
-- [ ] B. The 5 tool pages with the most impressions (from the export): add a short "how it works", step-by-step for
+- [~] B. The 5 tool pages with the most impressions (from the export): add a short "how it works", step-by-step for
       Windows/Mac/phone, and an FAQ with FAQ schema; link to the matching article
 - [ ] C. Articles for the searches where we show up but rank 8–30 (from the export)
 - [ ] D. Recheck Search Console after 4–6 weeks; repeat B for the next 5 pages
@@ -229,3 +229,11 @@ Search Console: 1,285 clicks from Google in the last 3 months (about 14 a day, n
 - Blog rebuilt (template is the privacy page). Checked all 28 sitemap pages at desktop and phone size: one H1, canonical = own address, valid JSON-LD, no sideways scroll, no ".com" left, no errors.
 - Left alone: the dotted menu labels (WHATS.MY.IP…), part of the design. The owner's line-ending-only changes (styles.css, favicon, cookie-consent.js, wrangler.jsonc, favicon-generator.html) not committed.
 - Next: step B once the Search Console export is in Downloads.
+
+### Review: step B, first batch (17 Dec 2026)
+- From the export: device info (2,085 clicks, 35,388 impressions, position 8.7), OS check (419 clicks, position 13.3) and port scanner (62 clicks from 14,910 impressions, position 26) get almost all the traffic, so they went first.
+- Each page now has a guide under the tool, written around what people actually search ("my device info", "device info online", "what is my os", "port scanner"): what the tool shows, what a website can't detect (exact phone model, Windows 10 vs 11, newer macOS), how to check in Windows/Mac/iPhone/Android settings, an FAQ and links to related tools. Port scanner adds open/closed/filtered meanings, common ports and how to test your own network.
+- New Google descriptions (150-155 characters) and FAQ structured data (Google rarely shows FAQ boxes now, but it helps them understand the page).
+- Small inline style for the guide (green links, indented lists); styles.css not touched (owner's uncommitted changes).
+- Checked desktop + phone: one H1, valid structured data, no sideways scroll, no errors.
+- Next batch: browser version, user agent, screen resolution.
