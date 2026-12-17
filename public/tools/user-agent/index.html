@@ -7,7 +7,7 @@
     <!-- Primary Meta Tags -->
     <title>What&#x27;s My User Agent? User Agent Checker | WhatsMyTools</title>
     <meta name="title" content="User Agent Checker - What's My User Agent String Parser | WhatsMyTools.org">
-    <meta name="description" content="View and analyze your browser's user agent string instantly. Parse user agent information to identify browser, OS, device details, and version. Free browser detection tool.">
+    <meta name="description" content="What is my user agent? See your browser&#x27;s user agent string instantly, decode browser, OS and device, copy it, and learn how to read or change it. Free.">
     <meta name="keywords" content="user agent checker, whats my user agent, browser user agent string, user agent parser online, browser detection, ua parser, browser fingerprint">
     <meta name="robots" content="index, follow">
     <meta name="language" content="English">
@@ -17,7 +17,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://whatsmytools.org/tools/user-agent/">
     <meta property="og:title" content="What&#x27;s My User Agent? User Agent Checker">
-    <meta property="og:description" content="View and analyze your browser's user agent string instantly. Parse user agent information to identify browser, OS, device details, and version.">
+    <meta property="og:description" content="What is my user agent? See your browser&#x27;s user agent string instantly, decode browser, OS and device, copy it, and learn how to read or change it. Free.">
     <meta property="og:image" content="https://whatsmytools.org/img/og-user-agent.png">
     <meta property="og:image:alt" content="User Agent Checker Tool">
     <meta property="og:site_name" content="WhatsMyTools.org">
@@ -71,6 +71,7 @@
       ]
     }
     </script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can a user agent identify me personally?", "acceptedAnswer": {"@type": "Answer", "text": "No. It doesn't contain your name or exact device, and millions of people share the same one. Combined with other details it can help tell browsers apart, so it's worth keeping your browser updated like everyone else."}}, {"@type": "Question", "name": "Why does my iPhone user agent show an old iOS version or \"Mac OS X\"?", "acceptedAnswer": {"@type": "Answer", "text": "Apple freezes some parts of the string for compatibility, and iPads ask for desktop websites by default, so they can look like a Mac. Check Settings > General > About for your real version."}}, {"@type": "Question", "name": "What is a user agent parser?", "acceptedAnswer": {"@type": "Answer", "text": "It's a tool that turns the long string into readable details such as browser, version and OS, which is exactly what this page does."}}]}</script>
 </head>
 <body>
     <header class="retro-header">
@@ -150,6 +151,51 @@
                     <p>
                         User agent strings can be used for browser fingerprinting, which may impact privacy. Modern browsers are working to reduce the amount of identifying information in user agent strings while maintaining compatibility with websites that rely on this data.
                     </p>
+                </div>
+                <div class="mt-2 seo-guide">
+<style>.seo-guide a{color:#00ff00}.seo-guide ul,.seo-guide ol{padding-left:1.6rem;margin:0 0 1rem}.seo-guide li{margin-bottom:.35rem}.seo-guide h2{margin:1.5rem 0 .5rem}.seo-guide code{word-break:break-all}</style>
+                    <h2>What is my user agent?</h2>
+                    <p>Click <strong>Analyze My User Agent</strong> above to see your browser's user agent string and what it means: browser and version, engine, operating system, device type and more. Use <strong>Copy User Agent</strong> to paste it into a support ticket or bug report. It all happens in your browser and nothing is sent to our servers.</p>
+                    <p>A typical user agent from Chrome on Windows looks like this:</p>
+                    <p><code>Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36</code></p>
+
+                    <h2>How to read a user agent string</h2>
+                    <ul>
+                        <li><strong>Mozilla/5.0:</strong> a leftover from the 1990s that almost every browser still sends for compatibility. It doesn't mean you use Firefox.</li>
+                        <li><strong>(Windows NT 10.0; Win64; x64):</strong> the operating system and processor type. "Windows NT 10.0" is used by both Windows 10 and 11.</li>
+                        <li><strong>AppleWebKit/537.36 (KHTML, like Gecko):</strong> the rendering engine, again partly kept for compatibility.</li>
+                        <li><strong>Chrome/131.0.0.0:</strong> the browser and its main version number.</li>
+                        <li><strong>Safari/537.36:</strong> included by Chrome-based browsers so older websites treat them like Safari.</li>
+                    </ul>
+                    <p>Edge adds <strong>Edg/</strong>, Opera adds <strong>OPR/</strong>, and phones include words like <strong>Mobile</strong>, <strong>Android</strong> or <strong>iPhone</strong>.</p>
+
+                    <h2>Why websites use your user agent</h2>
+                    <p>Websites read it to choose a mobile or desktop layout, offer the right download (for example Windows or Mac), work around browser bugs and count visitors by browser. It's also one of the signals used in browser fingerprinting, which is why browsers now share less detail than they used to.</p>
+
+                    <h2>How to change your user agent</h2>
+                    <p>Developers often test how a site behaves on another browser or device:</p>
+                    <ul>
+                        <li><strong>Chrome and Edge:</strong> open Developer Tools (F12), click the device icon to simulate a phone, or open the menu &gt; More tools &gt; Network conditions and untick "Use browser default".</li>
+                        <li><strong>Firefox:</strong> use Responsive Design Mode (Ctrl+Shift+M) and pick a device.</li>
+                        <li><strong>Safari:</strong> turn on the Develop menu in Settings &gt; Advanced, then use Develop &gt; User Agent.</li>
+                    </ul>
+                    <p>Changes made this way only last while Developer Tools is open. Run this checker again to confirm what websites see.</p>
+
+                    <h2>Frequently asked questions</h2>
+                    <h3>Can a user agent identify me personally?</h3>
+                    <p>No. It doesn't contain your name or exact device, and millions of people share the same one. Combined with other details it can help tell browsers apart, so it's worth keeping your browser updated like everyone else.</p>
+                    <h3>Why does my iPhone user agent show an old iOS version or "Mac OS X"?</h3>
+                    <p>Apple freezes some parts of the string for compatibility, and iPads ask for desktop websites by default, so they can look like a Mac. Check Settings &gt; General &gt; About for your real version.</p>
+                    <h3>What is a user agent parser?</h3>
+                    <p>It's a tool that turns the long string into readable details such as browser, version and OS, which is exactly what this page does.</p>
+
+                    <h2>Related tools</h2>
+                    <ul>
+                        <li><a href="/tools/browser-version/">Browser version checker</a>: is your browser up to date?</li>
+                        <li><a href="/tools/device-info/">Device info checker</a>: browser, OS, screen and hardware in one place.</li>
+                        <li><a href="/tools/os-check/">Operating system checker</a></li>
+                        <li>Guide: <a href="/blog/what-is-my-ip-address/">What is my IP address, and what can people see from it?</a></li>
+                    </ul>
                 </div>
             </div>
         </div>

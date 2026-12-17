@@ -197,7 +197,7 @@ Every page had two H1s because the logo is an `<h1>`. Google expects one main he
 - Checked: all 28 pages have exactly one H1; screenshots of 5 pages at desktop and phone width are pixel-identical before and after.
 - Blog rebuilt so articles use the new header. Owner's uncommitted changes (favicon, styles.css, cookie-consent.js, wrangler.jsonc, favicon-generator.html) left out of the commit.
 
-## Plan: more search traffic (17 Dec 2026), approved 17 Dec (A done, B first 3 pages done)
+## Plan: more search traffic (17 Dec 2026), approved 17 Dec (A done, B 6 pages done)
 Search Console: 1,285 clicks from Google in the last 3 months (about 14 a day, no clear growth). Site audit findings:
 1. **Tool pages are very thin**: 66–220 words each (OS check 72, units 66, IP 110). The big sites for "what is my IP",
    "screen resolution", "password generator" have a clear answer plus a useful explainer and FAQ. Thin pages rarely rank.
@@ -236,4 +236,11 @@ Search Console: 1,285 clicks from Google in the last 3 months (about 14 a day, n
 - New Google descriptions (150-155 characters) and FAQ structured data (Google rarely shows FAQ boxes now, but it helps them understand the page).
 - Small inline style for the guide (green links, indented lists); styles.css not touched (owner's uncommitted changes).
 - Checked desktop + phone: one H1, valid structured data, no sideways scroll, no errors.
-- Next batch: browser version, user agent, screen resolution.
+- Second batch done the same day, see below.
+
+### Review: step B, second batch (17 Dec 2026)
+- Browser version (2,684 impressions, position 37), user agent (4,264, position 42) and screen resolution (3,877, position 45): lots of searches, but we're on page 4-5, so these pages needed real content.
+- Guides written for the searches in the export: "what is my user agent", "browser version check", "is my browser up to date", "screen resolution test/checker", "is my screen 1080p/4K". Covers how to read a user agent and change it, how to update each browser, physical vs logical vs viewport size, scaling and zoom, and how to check in Windows/Mac settings. FAQ + related links on each.
+- New Google descriptions (151-153 characters) and FAQ structured data, same inline style as batch 1.
+- Checked desktop + phone: one H1, valid structured data, no sideways scroll, no errors.
+- Note: the browser checker's "up to date" test uses fixed minimum versions (Chrome/Edge 120, Firefox 115, Safari 17), which are now old. The guide tells people to use the About page for the exact answer; the code was left alone.
