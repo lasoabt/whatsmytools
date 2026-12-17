@@ -185,3 +185,14 @@ Same style as "What device am I using?": practical, about 900–1,100 words.
 - Found, not changed: every page on the site (tools, privacy page, blog) has two H1s because the logo is an H1. Making the logo a normal element would fix it site-wide.
 - No pictures yet. Your uncommitted changes (favicon, styles, cookie-consent.js, wrangler.jsonc…) were left alone and not committed.
 - Owner: read the articles, then push.
+
+## Plan: logo is no longer a heading (17 Dec 2026), approved
+Every page had two H1s because the logo is an `<h1>`. Google expects one main heading per page.
+- [x] On all pages except the home page (where the logo is the only H1), change `<h1 class="retro-logo">…</h1>` to `<div class="retro-logo">…</div>` (the CSS already resets heading margins, so it looks the same); `styles.css` not touched (it has uncommitted owner changes)
+- [x] Rebuild the blog (it copies the privacy page), compare screenshots before/after, check one H1 per page, commit; owner pushes
+
+### Review: logo heading (17 Dec 2026)
+- 27 pages changed (all tools, privacy, terms, blog home and the 4 articles): the logo's `<h1>` is now a `<div>` with the same class. Two lines per page, nothing else touched. Home page unchanged: its logo is its only H1.
+- No CSS change needed: `* { margin: 0 }` already removed the heading's default spacing. A first try added an inline margin and moved the logo down 27 px; caught by the screenshot comparison and removed.
+- Checked: all 28 pages have exactly one H1; screenshots of 5 pages at desktop and phone width are pixel-identical before and after.
+- Blog rebuilt so articles use the new header. Owner's uncommitted changes (favicon, styles.css, cookie-consent.js, wrangler.jsonc, favicon-generator.html) left out of the commit.
